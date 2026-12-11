@@ -8,7 +8,7 @@ function Carousel () {
 
 return (
 <Card className="card-dark carousel">
-    <div className='text-center'>
+    <div className='text-center mt-3'>
 <h2 className='playfair-display'>Bryta vanan</h2>
 <p className='strategy-text montserrat'>Här hittar du strategier du kan använda dig av när du upplever ett sug efter snus:</p>
 </div>
