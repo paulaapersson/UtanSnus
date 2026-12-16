@@ -1,16 +1,9 @@
-
-import Card from '../components/Card'
+ import Card from '../components/Card'
 import ProgressBar from '../components/Progressbar'
-import { Navigate } from 'react-router-dom'
-import { usePlan } from '../context/PlanContext'
-import { getPlanStats } from './utils/calculations'
+import { Route } from 'react-router-dom'
+import { Routes } from 'react-router-dom'
 
 function Start() {
-
-    const { plan } = usePlan()
-    if (!plan) return <Navigate to="/onboarding" />
-    
-    const s = getPlanStats(plan)
 
   return (
     <>
@@ -24,12 +17,12 @@ function Start() {
 <div className='d-flex text-white justify-content-center my-5 gap-5'>
 <div>
 <p className='mb-0 montserrat'>Sparade pengar</p>
-<p className='progress-numbers text-center playfair-display'>{s.savedNow} kr</p>
+<p className='progress-numbers text-center playfair-display'>275 kr</p>
 </div>
 
 <div>
 <p className='mb-0 montserrat'>Snusdosor</p>
-<p className='progress-numbers text-center playfair-display'>{s.dosesNow} st</p>
+<p className='progress-numbers text-center playfair-display'>4 st</p>
 </div>
 </div>
 
@@ -38,10 +31,10 @@ function Start() {
         <p className='text-start'>Min nedtrapppning</p>
     </div>
     <div>
-        <p className='text-end'>Vecka {s.currentWeek} av {s.totalWeeks}</p>
+        <p className='text-end'>Vecka 2 av 5</p>
     </div>
 </div>
-<ProgressBar value={s.progress}>
+<ProgressBar>
 
 </ProgressBar>
 </Card>
@@ -59,10 +52,8 @@ function Start() {
 </Card>
 </div>
 
-
    </>
   )
 }
-
 
 export default Start

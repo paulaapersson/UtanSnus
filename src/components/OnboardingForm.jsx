@@ -1,14 +1,12 @@
 import { useNavigate } from "react-router-dom";
 import Form from "./Form";
 import { onboardingSteps } from "./OnboardingSteps";
-import { usePlan } from "../context/PlanContext";
 
 function Onboarding () {
     const navigate = useNavigate()
-    const { savePlan } = usePlan()
 
     function handleSubmit(values) {
-        savePlan(values)
+        console.log(values)
     }
 
     return (
