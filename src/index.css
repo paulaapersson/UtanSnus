@@ -37,11 +37,11 @@
 }
 .progress{
   background-color: #8287C3 ;
-  border-radius: 2rem;
+  border-radius: 1rem;
 }
 .progress-bar {
   background-color: #B9D260 ;
-  border-radius: 2rem;
+  border-radius: 1rem;
 }
 .progress-numbers {
   color: #B9D260;
@@ -200,4 +200,44 @@ object-fit: cover;
 .carousel {
   margin-left: -0.5rem;
   margin-right: -0.5rem;
+}
+.btn-form {
+  background-color: #B9D260;
+  font-family: playfair-display;
+  font-size: 20px;
+  border-radius: 2rem;
+  border: none;
+  height: 38px;
+
+}
+.btn-option {
+  background-color: #242649;
+  font-family: montserrat;
+  font-size: 20px;
+  border-radius: 2rem;
+  border-color: #FFFFFF;
+  height: 75px;
+
+}
+.bi-dash-circle-fill {
+  font-size: 50px;
+  color: #ADD6EB ;
+}
+.bi-plus-circle-fill {
+  font-size: 50px;
+  color: #ADD6EB;
+}
+.btn {
+  font-family: playfair-display;
+  font-size: 40px;
+}
+.btn-link {
+  font-family: montserrat;
+  font-size: 20px;
+}
+.chevron {
+  font-size: 20px;
+}
+.bi-x {
+  font-size: 30px;
 }
